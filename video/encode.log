@@ -1,0 +1,47 @@
+ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.2.0 (Rev3, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Input #0, rawvideo, from 'fd:':
+  Duration: N/A, start: 0.000000, bitrate: 530841 kb/s
+  Stream #0:0: Video: rawvideo (RGB[24] / 0x18424752), rgb24, 1280x720, 530841 kb/s, 24 tbr, 24 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+[libx264 @ 0000016a39a2afc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000016a39a2afc0] profile High, level 3.1, 4:2:0, 8-bit
+[libx264 @ 0000016a39a2afc0] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=20.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'C:\260\PhotoGENicImport\video\PhotoGENic-demo.mp4':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1280x720, q=2-31, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc63.1.102 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=  144 fps=0.0 q=25.0 size=       0KiB time=00:00:05.91 bitrate=   0.1kbits/s speed=11.4x elapsed=0:00:00.52    frame=  354 fps=343 q=25.0 size=     768KiB time=00:00:14.66 bitrate= 429.0kbits/s speed=14.2x elapsed=0:00:01.03    [mp4 @ 0000016a399c9480] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000016a39a282c0] video:1273KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.595314%
+frame=  576 fps=404 q=-1.0 Lsize=    1281KiB time=00:00:23.91 bitrate= 438.8kbits/s speed=16.8x elapsed=0:00:01.42    
+[libx264 @ 0000016a39a2afc0] frame I:3     Avg QP:12.83  size: 80593
+[libx264 @ 0000016a39a2afc0] frame P:146   Avg QP:13.21  size:  6861
+[libx264 @ 0000016a39a2afc0] frame B:427   Avg QP:11.16  size:   140
+[libx264 @ 0000016a39a2afc0] consecutive B-frames:  0.9%  0.3%  1.6% 97.2%
+[libx264 @ 0000016a39a2afc0] mb I  I16..4: 38.6% 45.2% 16.1%
+[libx264 @ 0000016a39a2afc0] mb P  I16..4:  1.3%  2.9%  1.1%  P16..4:  5.6%  0.8%  0.6%  0.0%  0.0%    skip:87.8%
+[libx264 @ 0000016a39a2afc0] mb B  I16..4:  0.3%  0.0%  0.0%  B16..8:  0.4%  0.0%  0.0%  direct: 1.0%  skip:98.3%  L0:49.2% L1:42.3% BI: 8.5%
+[libx264 @ 0000016a39a2afc0] 8x8 transform intra:47.9% inter:72.6%
+[libx264 @ 0000016a39a2afc0] coded y,uvDC,uvAC intra: 47.9% 40.2% 25.8% inter: 1.1% 1.5% 0.1%
+[libx264 @ 0000016a39a2afc0] i16 v,h,dc,p: 56% 40%  3%  2%
+[libx264 @ 0000016a39a2afc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 17% 17%  4%  6%  6%  5%  7%  7%
+[libx264 @ 0000016a39a2afc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 24% 13%  4%  6%  6%  6%  5%  6%
+[libx264 @ 0000016a39a2afc0] i8c dc,h,v,p: 64% 20% 13%  4%
+[libx264 @ 0000016a39a2afc0] Weighted P-Frames: Y:10.3% UV:8.2%
+[libx264 @ 0000016a39a2afc0] ref P L0: 75.4% 24.6%
+[libx264 @ 0000016a39a2afc0] ref B L0: 77.8% 22.2%
+[libx264 @ 0000016a39a2afc0] ref B L1: 92.3%  7.7%
+[libx264 @ 0000016a39a2afc0] kb/s:434.44

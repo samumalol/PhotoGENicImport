@@ -1,0 +1,16 @@
+.photo-test .phone{position:relative;isolation:isolate;overflow:hidden}
+.scene-photo,.contrast-scrim{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene-photo{object-fit:cover;object-position:center;z-index:-3}
+.contrast-scrim{z-index:-2;background:transparent}
+.protected .contrast-scrim{background:linear-gradient(90deg,#080c0ee8 0%,#080c0ebd 30%,#080c0e80 57%,#080c0e66 100%),linear-gradient(0deg,#080c0ecc,transparent 25%,transparent 75%,#080c0e99)}
+.protected .phone{--muted:#d4dcd8;--green:#c5efad}
+.protected .phone text,.protected .phone .map-note{fill:#e2e8e4;color:#e2e8e4}
+.protected .phone .target-label{fill:var(--green)}
+.protected .phone .map .guide{stroke:#e2e8e4;opacity:.45}
+.protected .phone .map{filter:drop-shadow(0 1px 2px #000)}
+.protected .phone .copy,.protected .phone .top,.protected .phone .bottom{text-shadow:0 1px 3px #000b}
+.protected .phone .map circle[stroke-dasharray]{fill:#101613dd;stroke:var(--green)}
+.protected .phone .map circle[r="29"]{fill:#101613cc;stroke:#e2e8e455}
+.protected .phone .bottom{border-color:#ffffff40}
+#contrast-toggle{font-size:12px;border:1px solid #ffffff30}
+@media(orientation:landscape) and (max-height:520px){.photo-test .context{display:none}}
